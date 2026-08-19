@@ -1,0 +1,25 @@
+.r{
+    margin-left: 180px;
+    margin-top: 110px;
+}
+.r button{
+    background-color:blue;
+    color:white;
+    width:200px;
+    margin-left:20px;
+}
+.b{
+    margin-left: 550px;
+    margin-bottom: 300px;
+    
+}
+.m{
+    margin-top: 120px;
+    margin-left:-250px;
+    
+    
+}
+.n{
+    background-color:rgb(219, 205, 205);
+    height:100vh;
+}
